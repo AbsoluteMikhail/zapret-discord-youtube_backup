@@ -1,79 +1,181 @@
-# Zapret (обход блокировки Discord'а и Youtube'а)
+<div align="center">
 
-> [!NOTE]  
-> Данный репозиторий - **некоммерческая** *User-Friendly* сборка [оригинального репозитория](https://github.com/bol-van/zapret). Здесь используются оригинальные бинарники, сравнить которые вы можете с помощью хэша.
-> Так как zapret open-source, вы всегда можете сами собрать эти бинарники и не бояться вирусов.
-> 
->**Буду рад [⭐ поставленной репозиторию звезде](https://github.com/Flowseal/zapret-discord-youtube/stargazers) (в правом верхнем углу) 🙂**
+# <img src="https://cdn-icons-png.flaticon.com/128/5968/5968756.png" height=28 /> <a href="https://github.com/Flowseal/">Flowseal</a><a href="https://github.com/Flowseal/zapret-discord-youtube">/zapret-discord-youtube</a> <img src="https://cdn-icons-png.flaticon.com/128/1384/1384060.png" height=28 />
 
-##
+Альтернатива https://github.com/bol-van/zapret-win-bundle  
+Также вы можете материально поддержать оригинального разработчика zapret [тут](https://github.com/bol-van/zapret?tab=readme-ov-file#%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%B0%D1%82%D1%8C-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%B0)
+</div>
 
-> [!CAUTION]  
-> **Многие антивирусники** в данный момент жалуются на ***HackTool/RiskTool*** и ***WinDivert*** - это нормальное поведение, так как программа изменяет сетевые пакеты. Что с этим делать? Собрать бинарники самому из исходников, довериться уже собранным, либо не использовать вовсе.
+> [!CAUTION]
+>
+> ### ФЕЙКИ
+> Я не веду никакие другие страницы/группы в телеграм/ютуб каналы  
+> Если вы наткнулись на что-то вне этой страницы гитхаба, что распространяется от моего лица - **ФЕЙК**.
 
-## License
-
-Этот проект распространяется на условиях лицензии MIT.  
-Полный текст лицензии можно найти в файле [LICENSE.txt](./LICENSE.txt)
-
-## Guides
-### Windows
-> [!IMPORTANT]  
-> Если ещё не сделали этого, то скачайте последний [релиз](https://github.com/Flowseal/zapret-discord-youtube/releases), разархивируйте в отдельную папку.
-
-Запустите **от имени администратора** то, что вам нужно:
-- **`discord.bat`** - запустить обход дискорда.
-- **`general.bat`** - запустить обход дискорда и ютуба.
-  * Если обход не работает, пробуйте по порядку **`general (ALT ..).bat`** (также можете проверить стратегию на **МГТС**)
-###
-- **`service_install.bat`** - установить на автозапуск (в сервисы) любую стратегию из этого репозитория (стратегия **НЕ** должна начинаться со слова `service`)
-###
-- **`service_remove.bat`** - остановить и удалить сервисы выше
-
-## Решение проблем
-
-- Проверьте, запускаете ли вы файлы от **ИМЕНИ АДМИНИСТРАТОРА**
-- Не запускаются bat файлы? Попробуйте найти ответ здесь: https://github.com/Flowseal/zapret-discord-youtube/issues/522
-- <p style="text-align: left;">
-    <img src="https://cdn-icons-png.flaticon.com/16/3670/3670147.png" alt="discord" style="vertical-align: middle;"/>
-    Не работает <strong>YouTube</strong>? Попробуйте найти ответ здесь - 
-    <a href="https://github.com/Flowseal/zapret-discord-youtube/discussions/251">Обсуждение YouTube</a>
-  </p>
-- <p style="text-align: left;">
-    <img src="https://cdn-icons-png.flaticon.com/16/906/906361.png" alt="discord" style="vertical-align: middle;"/>
-    Не работает <strong>Discord</strong>? Попробуйте найти ответ здесь - 
-    <a href="https://github.com/Flowseal/zapret-discord-youtube/discussions/252">Обсуждение Discord</a>
-  </p>
-##
-- Не работает вместе с **VPN**? Отключите функцию **TUN** (Tunneling) в настройках VPN.
-- Попробуйте обновить бинарники с оригинального репозитория.
-
-### Остановка и удаление обхода
-Для этого запустите **`service_remove.bat`**.
-- Если WinDivert так и не удалился, узнайте его название с помощью команды `driverquery | find "Divert"` в cmd, а затем удалите данными командами (заместо WinDivert введите название, которые вы узнали):
-```
-sc stop WinDivert
-sc delete WinDivert
-```
-
-### Добавление дополнительных адресов заблокированных сайтов 
-- Список можно дополнить используя `list-general.txt` (для файлов `general`) и в список `list-discord` (для файлов `discord`).
-> [!IMPORTANT]  
-> После добавления сервис нужно перезапустить.
-
-## Linux
-В оригинальном репозитории [zapret](https://github.com/bol-van/zapret/) имеется достаточно информации для того, чтобы начать пользоваться обходом блокировок, но и стоит понимать, что нажатием одной кнопки ничего не заработает. \
-Достаточно следовать следующим инструкциям и всё внимательно читать:
-- [zapret/blob/master/docs/quick_start.md](https://github.com/bol-van/zapret/blob/master/docs/quick_start.md)
-- [zapret/blob/master/docs/readme.md](https://github.com/bol-van/zapret/blob/master/docs/readme.md)
-  * https://github.com/Flowseal/zapret-discord-youtube/issues/7
 > [!WARNING]
-> Если вы открываете Issue *(в этом репозитории)* с проблемой в использовании на **Linux**, то, как бы это не звучало, это ошибка. Все вопросы по работе на Linux нужно открывать в **[ОРИГИНАЛЬНОМ](https://github.com/bol-van/zapret/)** репозитории. Следовательно, задавайте вопросы [тут](https://github.com/bol-van/zapret/issues/).
+>
+> ### АНТИВИРУСЫ
+> WinDivert может вызвать реакцию антивируса.
+> WinDivert - это инструмент для перехвата и фильтрации трафика, необходимый для работы zapret.
+> Замена iptables и NFQUEUE в Linux, которых нет под Windows.
+> Он может использоваться как хорошими, так и плохими программами, но сам по себе не является вирусом.
+> Драйвер WinDivert64.sys подписан для возможности загрузки в 64-битное ядро Windows.
+> Но антивирусы склонны относить подобное к классам повышенного риска или хакерским инструментам.
+> В случае проблем используйте исключения или выключайте антивирус совсем.
+>
+> **Выдержка из [`readme.md`](https://github.com/bol-van/zapret-win-bundle/blob/master/readme.md#%D0%B0%D0%BD%D1%82%D0%B8%D0%B2%D0%B8%D1%80%D1%83%D1%81%D1%8B) репозитория [bol-van/zapret-win-bundle](https://github.com/bol-van/zapret-win-bundle)*
 
-## Support
+> [!IMPORTANT]
+> Все бинарные файлы в папке [`bin`](./bin) взяты из [zapret-win-bundle/zapret-winws](https://github.com/bol-van/zapret-win-bundle/tree/master/zapret-winws). Вы можете это проверить с помощью хэшей/контрольных сумм. Проверяйте, что запускаете, используя сборки из интернета!
 
-Вы можете поддержать проект, поставив :star: (сверху справа этой страницы)!  
-Также, вы можете поддержать разработчика [оригинального репозитория zapret](https://github.com/bol-van/zapret/issues/590) тут - https://github.com/bol-van/zapret/issues/590
+## ⚙️Использование
+
+1. Включите Secure DNS
+    * В Chrome - "Использовать безопасный DNS", и выбрать поставщика услуг DNS (выбрать вариант, отличный от поставщика по умолчанию)
+    * В Firefox - "Включить DNS через HTTPS, используя: Максимальную защиту", затем "Выбрать поставщика" и вписать URL поставщика вручную, например можно использовать `https://dns.google/dns-query` (т.к. поставщик Cloudflare может быть заблокирован)
+    * В Windows 11 поддерживается включение Secure DNS прямо в настройках ОС - [инструкция тут](https://www.howtogeek.com/765940/how-to-enable-dns-over-https-on-windows-11/). Рекомендуется, если вы пользуетесь Windows 11
+
+2. Скачайте архив (zip/rar) со [страницы последнего релиза](https://github.com/Flowseal/zapret-discord-youtube/releases/latest)
+
+3. Зайдите в свойства скачанного архива и поставьте галочку "Разблокировать". Если вы используете архиватор 7-Zip или PeaZip, этот шаг можно пропустить
+
+4. Распакуйте содержимое архива по пути, который не содержит кириллицу/спец. символы
+
+5. Запустите нужный файл
+
+## ℹ️Краткие описания файлов
+
+- [**`general.bat ...`**](./general.bat) - запуск стратегии вручную
+
+  Запуск вручную можно использовать для проверки работоспособности стратегий. Работоспособность той или иной стратегии зависит от многих факторов. **Пробуйте разные стратегии (ALT, FAKE и другие), пока не найдёте рабочее для вас решение**
+
+- [**`service.bat`**](./service.bat) - установка в автозапуск и другие функции:
+  - <ins>**`Install Service`** - установка любой стратегии в автозапуск (services.msc)</ins>
+  - **`Remove Services`** - удаление стратегии и WinDivert из служб
+  - **`Check Status`** - проверка статуса обхода и служб (стратегии на автозапуске и WinDivert)
+  - **`Run Diagnostics`** - диагностика на распространённые причины, по которым zapret может не работать.  
+  В конце можно очистить кэш <img src="https://cdn-icons-png.flaticon.com/128/5968/5968756.png" height=11 /> `Discord`, что может помочь, если он неожиданно перестал работать
+  - **`Check Updates`** - проверка на обновления
+  - **`Switch Check Updates`** - Вкл/Выкл автоматическую проверку на обновления
+  - **`Switch Game Filter`** - переключение режима обхода для игр (и других сервисов, использующих UDP и TCP на портах выше 1023).  
+  **После переключения требуется перезапуск стратегии.**  
+  В скобках указан текущий статус (включено/выключено).
+  - **`Switch ipset`** - переключение режима обхода сервисов из `ipset-all.txt`.  
+  Полезно при тестировании, если не работает ресурс, который без zapret работает  
+  В скобках указан текущий статус:
+    - `none` - никакие айпи не попадают под проверку
+    - `loaded` - айпи проверяется на вхождение в список
+    - `any` - любой айпи попадает под фильтр  
+  - **`Update ipset list`** - обновление списка `ipset-all.txt` актуальным из репозитория
+  - **`Update hosts file`** - обновление файла hosts <ins>**для починки подключения к голосовому чату Discord**</ins>
+  - **`Run Tests`** - запуск утилиты для проверки стратегий на работоспособность:
+    - `Standard tests` - проверка сайтов из `utils/targets.txt`
+    - `DPI checkers` - проверка DPI на различных провайдерах (Cloudflare, Amazon и др.)
+
+
+## ☑️Распространенные вопросы и проблемы
+
+### После запуска скрипта `general*` ничего не происходит
+
+- После запуска стратегии (отдельным bat файлом, не через service), должен открыться winws.exe (обход), который можно увидеть в панели задач.  
+Если этого не произошло, то см. [#522](https://github.com/Flowseal/zapret-discord-youtube/issues/522)
+
+### Бесконечное "подключение" к голосовому чату Discord
+Запустите **`service.bat`**, выберите пункт **`Update hosts file (for discord voice)`**. После чего, если ваш hosts будет неактуальным, то Вам будет предложено обновить его самостоятельно:  
+  - Cкопируйте весь текст из открывшегося блокнота
+  - Откройте файл `hosts` в появившейся папке с помощью текстового редактора
+  - Добавьте в конец файла `hosts` то, что скопировали (или замените, если до этого Вы уже добавляли подобное)
+  - Сохраните и перепроверьте подключение. Если не работает - убедитесь, что файл `hosts` действительно сохранился.
+
+### Обход не работает / перестал работать
+
+> [!IMPORTANT]
+> **Стратегии со временем могут переставать работать.**
+> Определенная стратегия может работать какое-то время, но со временем она может переставать работать из-за обнаружения.
+> В репозитории представлены множество различных стратегий для обхода. Если ни одна из них вам не помогает, то вам необходимо создать новую, взяв за основу одну из представленных здесь и изменив её параметры.
+> Информацию про параметры стратегий вы можете найти [тут](https://github.com/bol-van/zapret/blob/master/docs/readme.md#nfqws).
+
+- Проверьте, чтобы не было ошибок в `service.bat` -> `Run Diagnostics`
+
+- Убедитесь, что адрес ресурса записан в списках доменов или IP
+
+- Проверьте другие стратегии (**`ALT`**/**`FAKE`** и другие)
+
+- Попробуйте полную переустановку (см. раздел ниже)
+
+- См. [#765](https://github.com/Flowseal/zapret-discord-youtube/issues/765)
+
+### Как переустновить/обновить полностью?
+- Сохраните ресурсы/данные, которые вы сами добавляли
+- Перезапустите устройство
+- `service.bat` -> `Remove Services`
+- `service.bat` -> `Run Diagnostics` (если есть ошибки - устраните их) -> в конце Y
+- Удалите папку с запретом
+- Скачайте последнюю версию [со страницы релизов](https://github.com/Flowseal/zapret-discord-youtube/releases) (`zapret-discord-youtube-...`)
+- Нажмите пкм по архиву -> свойства. Если снизу справа есть галочка разблокировать, то нажмите на неё -> применить -> ОК
+- Распакуйте в новую папку в корне диска (без спец. символов и пробелов)
+- Далее пробуйте запускать различные `general` скрипты (стратегии). Проверьте доступность интернет ресурсов - если не работают, то закрывайте программу (в панели задач иконка замочка) и пробуйте другую стратегию
+- Как найдёте рабочую стратегию, можете поставить её на автозапуск: `service.bat` -> `Install Service` -> выбираете нужную
+
+### Не работает игра/приложение с включённым запретом
+
+- Проверьте, что в service.bat `Game Filter` **`disabled`**, а `ipset` **`empty`**. Иначе это может затронуть доступность ресурсов, которых вы не ожидали.
+
+### Античит ругается на WinDivert
+
+- Прочитайте инструкцию тут - https://github.com/bol-van/zapret-win-bundle/tree/master/windivert-hide
+
+### Требуется цифровая подпись драйвера WinDivert (Windows 7)
+
+- Замените файлы `WinDivert.dll` и `WinDivert64.sys` в папке [`bin`](./bin) на одноименные из [zapret-win-bundle/win7](https://github.com/bol-van/zapret-win-bundle/tree/master/win7)
+
+### При удалении с помощью [**`service.bat`**](./service.bat), WinDivert остается в службах
+
+1. Узнайте название службы с помощью команды, в командной строке Windows (Win+R, `cmd`):
+
+```cmd
+driverquery | find "Divert"
+```
+
+2. Остановите и удалите службу командами:
+
+```cmd
+sc stop название_из_первого_шага
+
+sc delete название_из_первого_шага
+```
+
+### Не работает <img src="https://cdn-icons-png.flaticon.com/128/1384/1384060.png" height=18 /> YouTube
+
+- Убедитесь что вы настроили Secure DNS.
+- Отключите блокировщик рекламы, известно что YouTube начал с ними бороться.
+- Пробуйте все другие стратегии (если раньше работало, но перестало).
+- См. также [#251](https://github.com/Flowseal/zapret-discord-youtube/discussions/251)
+
+### Не работает <img src="https://cdn-icons-png.flaticon.com/128/5968/5968756.png" height=18 /> Discord
+
+- Желательно сначала узнать, на какой стратегии открывается сайт YouTube. Запустите эту стратегию.
+- Проверьте Discord в браузере: https://discord.com/app. В браузере работает? Если работает, то можете пользоваться в нём.
+- Если Discord и в браузере не работает, убедитесь что вы настроили Secure DNS, и после этого ещё раз пробуйте все стратегии. Бывает такое, что на одной стратегии YouTube работает, а Discord нет.
+- См. также [#252](https://github.com/Flowseal/zapret-discord-youtube/discussions/252)
+
+### Не нашли своей проблемы
+
+* Создайте её [тут](https://github.com/Flowseal/zapret-discord-youtube/issues)
+
+## 🗒️Добавление адресов прочих ресурсов
+
+Список адресов для обхода можно расширить, добавляя их в:
+- [`list-general.txt`](./lists/list-general.txt) для доменов (поддомены автоматически учитываются)
+- [`list-exclude.txt`](./lists/list-exclude.txt) для исключения доменов (например, если айпи сети указан в `ipset-all.txt`, но конкретный домен из этой сети не надо фильтровать)
+- [`ipset-all.txt`](./lists/ipset-all.txt) для IP и подсетей
+- [`ipset-exclude.txt`](./lists/ipset-exclude.txt) для исключения IP и подсетей
+
+## ⭐Поддержка проекта
+
+Вы можете поддержать проект, поставив :star: этому репозиторию (сверху справа этой страницы)
+
+Также вы можете материально поддержать оригинального разработчика zapret [тут](https://github.com/bol-van/zapret?tab=readme-ov-file#%D0%BF%D0%BE%D0%B4%D0%B4%D0%B5%D1%80%D0%B6%D0%B0%D1%82%D1%8C-%D1%80%D0%B0%D0%B7%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%87%D0%B8%D0%BA%D0%B0)
 
 <a href="https://star-history.com/#Flowseal/zapret-discord-youtube&Date">
  <picture>
@@ -83,11 +185,12 @@ sc delete WinDivert
  </picture>
 </a>
 
-## Credits & Contributors
-<p align="left">
-  <a href="https://github.com/Flowseal/zapret-discord-youtube/graphs/contributors">
-    <img src="https://contrib.rocks/image?repo=Flowseal/zapret-discord-youtube" />
-  </a>
-</p>
+## ⚖️Лицензирование
 
-* Many thanks to [bol-van](https://github.com/bol-van/), creator of original [zapret](https://github.com/bol-van/zapret/) repository.
+Проект распространяется на условиях лицензии [MIT](https://github.com/Flowseal/zapret-discord-youtube/blob/main/LICENSE.txt)
+
+## 🩷Благодарность участникам проекта
+
+[![Contributors](https://contrib.rocks/image?repo=Flowseal/zapret-discord-youtube)](https://github.com/Flowseal/zapret-discord-youtube/graphs/contributors)
+
+💖 Отдельная благодарность разработчику [zapret](https://github.com/bol-van/zapret) - [bol-van](https://github.com/bol-van)
